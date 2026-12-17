@@ -1,0 +1,10 @@
+PERSONAL EXPENSE TRACKER INSIGHTS
+---------------------------------
+Total Income: Rs 96500.00
+Total Expense: Rs 81897.92
+Net Savings: Rs 14602.08 (15.1% of income)
+Highest spending category: Education (Rs 28933.80)
+Highest spending month: 2026-07 (Rs 23322.60)
+Average expense: Rs 737.82, Median: Rs 522.28, Std Dev: Rs 602.90
+Unusually large expenses (outliers): 8
+Advice: Good job saving! Keep an eye on Education spending.
